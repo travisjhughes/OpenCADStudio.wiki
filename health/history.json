@@ -1,0 +1,33 @@
+[
+ {
+  "release": "coverage-health-test@e9141cf1a",
+  "commit": "e9141cf1a486c6797a20f7472c914550ec8b5380",
+  "date": "2026-11-14",
+  "values": {
+   "upward_pairs": 32,
+   "upward_files": 180,
+   "mutual_pairs": 26,
+   "large_files": 59,
+   "long_functions": 532,
+   "message_variants": 1276,
+   "panic_sites": 671,
+   "panic_sites_file_load": 8,
+   "unsafe_undocumented": 105,
+   "test_functions": 6197,
+   "clippy_warnings": 909,
+   "compiler_warnings": 54,
+   "rustfmt_files": 158,
+   "tests": 6167,
+   "dependencies_direct": 85,
+   "dependencies_total": 790,
+   "advisories": 30,
+   "coverage_core": 58.3,
+   "coverage_all": 52.5,
+   "coverage_layer_0": 60.2,
+   "coverage_layer_1": 51.6,
+   "coverage_layer_2": 68.3,
+   "coverage_layer_3": 62.9,
+   "coverage_layer_4": 47.1
+  }
+ }
+]
